@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FarmBot</string>
+    <string name="acc_desc">FarmBot инжектит тапы для автоигры</string>
+</resources>
